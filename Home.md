@@ -7,7 +7,7 @@ Welcome to the CurseGradle wiki!
 ## Basic Buildscript
 ```gradle
 plugins {
-  id 'com.matthewprenger.cursegradle' version '1.0.0'
+  id 'com.matthewprenger.cursegradle' version '1.0.1'
 }
 
 curseforge {
