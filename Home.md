@@ -113,7 +113,7 @@ curseforge {
 
 #### `mainArtifact` - ***Required***
 
-The main artifact is applied per project and should be the primary binary produced by the build. Although this is a required field, it can be left out if the `java` gradle plugin is applied. If so, the java `jar` task will be selected automatically.
+The main artifact is applied per project and should be the primary binary produced by the build. ***Although this is a required field, it can be left out if the `java` gradle plugin is applied. If so, the java `jar` task will be selected automatically.***
 ```gradle
 curseforge {
   project {
@@ -124,7 +124,7 @@ curseforge {
 
 #### `addGameVersion` - ***Required***
 
-Add a version of Minecraft that is compatible with this upload. **If [ForgeGradle](https://github.com/MinecraftForge/ForgeGradle) is applied, this field can be left out and will be pulled from ForgeGradle.**
+Add a version of Minecraft that is compatible with this upload. ***If [ForgeGradle](https://github.com/MinecraftForge/ForgeGradle) is applied, this field can be left out and will be pulled from ForgeGradle.***
 ```gradle
 curseforge {
   project {
