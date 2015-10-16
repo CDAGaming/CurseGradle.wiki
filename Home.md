@@ -45,7 +45,7 @@ Each project will get it's own task called: `curseforge<id>` (`curseforge123` an
 ### Artifacts
 Any argument below that takes an artifact, that would be `mainArtifact` and `addArtifact` currently, can be customized individually. Each artifact can have the following properties defined:
 
-* `changelogType`: The type of changelog. This can either be: `text` or `html`, and defaults to `text`. Markdown coming soon(tm).
+* `changelogType`: The type of changelog. This can be: `text`, `html`, or `markdown`. The default is `text`.
 * `changelog`: A list of changes for the current build. This can be a `String` or a `File`. If a file is set, its contents will be used. **This is a required field**.
 * `displayName`: A user-friendly display name for the artifact. This can be a `String` or a `File`. If a file is specified, its contents will be used.
 * `releaseType`: One of `alpha`, `beta`, or `release`. This tells end users how stable the file is. Once again, a file can be specified if you so desire. **This is a required field**.
