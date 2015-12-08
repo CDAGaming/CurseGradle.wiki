@@ -5,9 +5,10 @@ Welcome to the CurseGradle wiki!
 * [ForgeGradle](https://github.com/MinecraftForge/ForgeGradle/)
 
 ## Basic Buildscript
+To find out which versions are available, check [HERE](https://plugins.gradle.org/plugin/com.matthewprenger.cursegradle).
 ```gradle
 plugins {
-  id 'com.matthewprenger.cursegradle' version '1.0.1'
+  id 'com.matthewprenger.cursegradle' version '<VERSION>'
 }
 
 curseforge {
