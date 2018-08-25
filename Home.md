@@ -75,7 +75,7 @@ curseforge {
     changelogType = 'html'
     changelog = '<h2>Big Changes!</h2>'
     relations {
-      requiredLibrary 'railcraft'
+      requiredDependency 'railcraft'
     }
   }
 }
