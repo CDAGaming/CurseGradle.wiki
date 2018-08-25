@@ -56,9 +56,9 @@ curseforge {
   project {
     mainArtifact(jar) {
       relations {
-        requiredLibrary 'railcraft' // Railcraft is required
+        requiredDependency 'railcraft' // Railcraft is required
         embeddedLibrary 'cofhlib' // CoFH Lib is shipped with the artifact
-        optionalLibrary 'notenoughitems' // Not Enough Items is an optional addon
+        optionalDependency 'notenoughitems' // Not Enough Items is an optional addon
         tool 'worldedit' // World Edit is a compatible tool
         incompatible 'buildcraft' // BuildCraft is not compatible
       }
