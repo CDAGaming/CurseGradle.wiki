@@ -50,7 +50,7 @@ Any argument below that takes an artifact, that would be `mainArtifact` and `add
 * `changelog`: A list of changes for the current build. This can be a `String` or a `File`. If a file is set, its contents will be used. **This is a required field**.
 * `displayName`: A user-friendly display name for the artifact. This can be a `String` or a `File`. If a file is specified, its contents will be used.
 * `releaseType`: One of `alpha`, `beta`, or `release`. This tells end users how stable the file is. Once again, a file can be specified if you so desire. **This is a required field**.
-* `relations`: Dependencies, incompatibilities, or relationships with other projects on CurseForge. *This can also be specified on the project level*. To get the project's unique slug, look in the URL on CurseForge Example: Railcraft: `http://minecraft.curseforge.com/mc-mods/51195-railcraft`, the slug is `railcraft`.
+* `relations`: Dependencies, incompatibilities, or relationships with other projects on CurseForge. *This can also be specified on the project level*. To get the project's unique slug, look in the URL on CurseForge Example: Railcraft: `http://minecraft.curseforge.com/mc-mods/railcraft`, the slug is `railcraft`.
 ```gradle
 curseforge {
   project {
