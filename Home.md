@@ -163,7 +163,7 @@ curseforge {
 }
 ```
 
-#### debug
+#### `debug`
 Debug mode will stop just short of actually uploading the file to Curse, and instead spit out the JSON to the console. Useful for testing your buildscript.
 ```gradle
 curseforge {
@@ -176,7 +176,7 @@ curseforge {
 }
 ```
 
-#### javaVersionAutoDetect
+#### `javaVersionAutoDetect`
 If this is left enabled, CurseGradle will automatically detect the compatible versions of Java for the project and add them to the CurseForge metadata.
 ```gradle
 curseforge {
@@ -189,7 +189,7 @@ curseforge {
 }
 ```
 
-#### javaIntegration
+#### `javaIntegration`
 Enable integration with the Gradle Java plugin. This includes setting the default artifact to the jar task.
 ```gradle
 curseforge {
@@ -202,7 +202,7 @@ curseforge {
 }
 ```
 
-#### forgeGradleIntegration
+#### `forgeGradleIntegration`
 Enable integration with the ForgeGradle plugin. This includes setting dependencies on the reobfuscation tasks.
 Set this to false to disable automatic rebuild, e.g. if you want to push the same artifact to multiple destinations (GitHub releases, ...).
 ```gradle
