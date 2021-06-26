@@ -17,7 +17,7 @@ curseforge {
     id = '12345'
     changelog = 'Some changes'
     releaseType = 'alpha'
-    addGameVersion '1.8'
+    addGameVersion '1.12.2'
 
     mainArtifact(jar) {
       displayName = "MyMod version: $project.version"
@@ -131,7 +131,7 @@ Add a version of Minecraft that is compatible with this upload. ***If [ForgeGrad
 ```gradle
 curseforge {
   project {
-    addGameVersion '1.8'
+    addGameVersion '1.12.2'
   }
 }
 ```
