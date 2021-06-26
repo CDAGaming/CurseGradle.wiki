@@ -157,6 +157,7 @@ curseforge {
   options {
     debug = false // defaults to false
     javaVersionAutoDetect = true // defaults to true
+    detectNewerJava = false // defaults to false
     javaIntegration = true // defaults to true
     forgeGradleIntegration = true // defaults to true
   }
@@ -185,6 +186,19 @@ curseforge {
   }
   options {
     javaVersionAutoDetect = false // defaults to true
+  }
+}
+```
+
+#### `detectNewerJava`
+If this is enabled, CurseGradle will detect Java 9 and later versions of Java for the project and add them to the CurseForge metadata.
+```gradle
+curseforge {
+  project {
+    //...
+  }
+  options {
+    detectNewerJava = true // defaults to false
   }
 }
 ```
