@@ -5,10 +5,10 @@ Welcome to the CurseGradle wiki!
 * [ForgeGradle](https://github.com/MinecraftForge/ForgeGradle/)
 
 ## Basic Buildscript
-To find out which versions are available, check [HERE](https://plugins.gradle.org/plugin/com.matthewprenger.cursegradle).
+To find out which versions are available, check [HERE](https://plugins.gradle.org/plugin/io.github.CDAGaming.cursegradle).
 ```gradle
 plugins {
-  id 'com.matthewprenger.cursegradle' version '<VERSION>'
+  id 'io.github.CDAGaming.cursegradle' version '<VERSION>'
 }
 
 curseforge {
@@ -20,7 +20,7 @@ curseforge {
     addGameVersion '1.12.2'
 
     mainArtifact(jar) {
-      displayName = "MyMod version: $project.version"
+      it.displayName = "MyMod version: $project.version"
     }
   }
 }
@@ -157,9 +157,10 @@ curseforge {
   options {
     debug = false // defaults to false
     javaVersionAutoDetect = true // defaults to true
-    detectNewerJava = false // defaults to false
-    javaIntegration = true // defaults to true
-    forgeGradleIntegration = true // defaults to true
+    javaIntegration = <VALUE> // defaults to true, if the java plugin (Or Java data) is present
+    bukkitIntegration = false // defaults to false
+    forgeGradleIntegration = <VALUE> // defaults to true, if a valid ForgeGradle plugin is present
+    fabricLoomIntegration = <VALUE> // defaults to true, if the Fabric Loom plugin is present
   }
 }
 ```
@@ -190,19 +191,6 @@ curseforge {
 }
 ```
 
-#### `detectNewerJava`
-If this is enabled, CurseGradle will detect Java 9 and later versions of Java for the project and add them to the CurseForge metadata.
-```gradle
-curseforge {
-  project {
-    //...
-  }
-  options {
-    detectNewerJava = true // defaults to false
-  }
-}
-```
-
 #### `javaIntegration`
 Enable integration with the Gradle Java plugin. This includes setting the default artifact to the jar task.
 ```gradle
@@ -211,7 +199,7 @@ curseforge {
     //...
   }
   options {
-    javaIntegration = false // defaults to true
+    javaIntegration = false // defaults to true, if the java plugin (Or Java data) is present
   }
 }
 ```
@@ -225,7 +213,21 @@ curseforge {
     //...
   }
   options {
-    forgeGradleIntegration = false // defaults to true
+    forgeGradleIntegration = false // defaults to true, if a valid ForgeGradle plugin is present
+  }
+}
+```
+
+#### `fabricLoomIntegration`
+Enable integration with the Fabric Loom plugin. This includes setting dependencies on the reobfuscation tasks.
+Set this to false to disable automatic rebuild, e.g. if you want to push the same artifact to multiple destinations (GitHub releases, ...).
+```gradle
+curseforge {
+  project {
+    //...
+  }
+  options {
+    fabricLoomIntegration = false // defaults to true, if the Fabric Loom plugin is present
   }
 }
 ```
